@@ -1,6 +1,6 @@
-Projekt jest nieoficjalną aplikacją GitHub.
+## Projekt jest nieoficjalną aplikacją GitHub.
 
-Projekt ma za zadanie 
+### Projekt ma za zadanie 
 - Znalezienie konkretnego użytkownika i jego repozytoriów
 - Znalezienie wielu użytkowników o zbliżonej nazwie
 - Odnalezienie konkretnego projektu o zadanej nazwie
